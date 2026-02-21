@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Memory Flip Game</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Memory Flip Challenge</h1>
+
+        <p class="welcome-text">
+            Match all 6 pairs before your 3 wrong attempts are gone.
+        </p>
+
+        <p>Wrong Attempts Left: <span id="attempts">3</span></p>
+
+        <div class="grid" id="gameBoard"></div>
+
+        <p id="result"></p>
+
+        <button class="game-btn" onclick="restartGame()">Restart Game</button>
+
+        <br><br>
+
+        <a href="index.html">
+            <button class="game-btn">Back to Home</button>
+        </a>
+    </div>
+
+    <script src="memory.js"></script>
+
+</body>
+
+</html>
